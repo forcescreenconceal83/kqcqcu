@@ -1,0 +1,699 @@
+<svg width="2310pt" height="2642pt" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events" style="overflow: hidden; "><g id="viewport-20240628071648663" class="svg-pan-zoom_viewport" transform="matrix(0.30971442003535105,0,0,0.30971442003535105,-81.66458204913899,24.89380885607916)" style="transform: matrix(0.309714, 0, 0, 0.309714, -81.6646, 24.8938);">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 2638)">
+<title>G</title>
+<!-- Users -->
+<g id="node1" class="node">
+<title>Users</title>
+<polygon fill="blue" stroke="none" points="1792,-2250 1792,-2310 2297,-2310 2297,-2250 1792,-2250" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #0000cc; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1792,-2250 1792,-2310 2297,-2310 2297,-2250 1792,-2250" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="2000.02" y="-2271.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="32.00" fill="#ffffff" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #e8e6e3;">Users</text>
+<polygon fill="#e7e2dd" stroke="none" points="1792,-2190 1792,-2250 2297,-2250 2297,-2190 1792,-2190" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1792,-2190 1792,-2250 2297,-2250 2297,-2190 1792,-2190" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1803" y="-2210.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">userID &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="2017.81,-2200.6 2017.81,-2239 2286,-2239 2286,-2200.6 2017.81,-2200.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="2111.7" y="-2211.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">SERIAL &#160;&#160;pk</text>
+<polygon fill="#ffffff" stroke="none" points="1792,-2130 1792,-2190 2297,-2190 2297,-2130 1792,-2130" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1792,-2130 1792,-2190 2297,-2190 2297,-2130 1792,-2130" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1803" y="-2150.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">firstName &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="1991.14,-2140.6 1991.14,-2179 2286,-2179 2286,-2140.6 1991.14,-2140.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="2015.7" y="-2151.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">VARCHAR(100) * &#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="1792,-2070 1792,-2130 2297,-2130 2297,-2070 1792,-2070" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1792,-2070 1792,-2130 2297,-2130 2297,-2070 1792,-2070" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1803" y="-2090.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">lastName &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="1990.27,-2080.6 1990.27,-2119 2286,-2119 2286,-2080.6 1990.27,-2080.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="2015.7" y="-2091.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">VARCHAR(100) * &#160;</text>
+<polygon fill="#ffffff" stroke="none" points="1792,-2010 1792,-2070 2297,-2070 2297,-2010 1792,-2010" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1792,-2010 1792,-2070 2297,-2070 2297,-2010 1792,-2010" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1803" y="-2030.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">email &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="1960.92,-2020.6 1960.92,-2059 2286,-2059 2286,-2020.6 1960.92,-2020.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="2015.7" y="-2031.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">VARCHAR(100) * &#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="1792,-1950 1792,-2010 2297,-2010 2297,-1950 1792,-1950" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1792,-1950 1792,-2010 2297,-2010 2297,-1950 1792,-1950" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1803" y="-1970.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">PASSWORD &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="2016.36,-1960.6 2016.36,-1999 2286.66,-1999 2286.66,-1960.6 2016.36,-1960.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="2016.36" y="-1971.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">VARCHAR(100) * &#160;</text>
+<polygon fill="#ffffff" stroke="none" points="1792,-1890 1792,-1950 2297,-1950 2297,-1890 1792,-1890" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1792,-1890 1792,-1950 2297,-1950 2297,-1890 1792,-1890" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1803" y="-1910.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">nationalCode &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="2032.11,-1900.6 2032.11,-1939 2286,-1939 2286,-1900.6 2032.11,-1900.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="2045.95" y="-1911.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">VARCHAR(10) &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="1792,-1830 1792,-1890 2297,-1890 2297,-1830 1792,-1830" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1792,-1830 1792,-1890 2297,-1890 2297,-1830 1792,-1830" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1803" y="-1850.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">phoneNumber &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="2039.21,-1840.6 2039.21,-1879 2286,-1879 2286,-1840.6 2039.21,-1840.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="2045.95" y="-1851.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">VARCHAR(15) &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="1792,-1770 1792,-1830 2297,-1830 2297,-1770 1792,-1770" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1792,-1770 1792,-1830 2297,-1830 2297,-1770 1792,-1770" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1803" y="-1790.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">userAddress &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="2093.43,-1780.6 2093.43,-1819 2286,-1819 2286,-1780.6 2093.43,-1780.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="2177.55" y="-1791.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">TEXT &#160;&#160;</text>
+<polygon fill="none" stroke="#29235c" stroke-width="2" points="1791,-1769 1791,-2311 2298,-2311 2298,-1769 1791,-1769" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+</g>
+<!-- BankAccounts -->
+<g id="node2" class="node">
+<title>BankAccounts</title>
+<polygon fill="blue" stroke="none" points="1128,-2310 1128,-2370 1749,-2370 1749,-2310 1128,-2310" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #0000cc; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1128,-2310 1128,-2370 1749,-2370 1749,-2310 1128,-2310" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1326.48" y="-2331.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="32.00" fill="#ffffff" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #e8e6e3;">BankAccounts</text>
+<polygon fill="#e7e2dd" stroke="none" points="1128,-2250 1128,-2310 1749,-2310 1749,-2250 1128,-2250" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1128,-2250 1128,-2310 1749,-2310 1749,-2250 1128,-2250" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1139" y="-2270.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">bankAccountNumber &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="1464.5,-2260.6 1464.5,-2299 1738.34,-2299 1738.34,-2260.6 1464.5,-2260.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="1464.5" y="-2271.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">VARCHAR(20) &#160;&#160;pk</text>
+<polygon fill="#ffffff" stroke="none" points="1128,-2190 1128,-2250 1749,-2250 1749,-2190 1128,-2190" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1128,-2190 1128,-2250 1749,-2250 1749,-2190 1128,-2190" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1139" y="-2210.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">userID &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="1459.85,-2200.6 1459.85,-2239 1738,-2239 1738,-2200.6 1459.85,-2200.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="1659.78" y="-2211.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">INT &#160;&#160;</text>
+<polygon fill="none" stroke="#29235c" stroke-width="2" points="1127,-2189 1127,-2371 1750,-2371 1750,-2189 1127,-2189" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+</g>
+<!-- BankAccounts&#45;&gt;Users -->
+<!-- BankAccounts&#45;&gt;Users -->
+<g id="edge2" class="edge">
+<title>BankAccounts:e-&gt;Users:w</title>
+<path fill="none" stroke="#94a3b8" d="M1750.5,-2220C1763.83,-2220 1769.67,-2220 1779.25,-2220" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #b0a99f;"></path>
+<polygon fill="#94a3b8" stroke="#94a3b8" points="1778.99,-2223.5 1788.99,-2220 1778.99,-2216.5 1778.99,-2223.5" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #b0a99f; --darkreader-inline-stroke: #b0a99f;"></polygon>
+</g>
+<!-- RialWallets -->
+<g id="node3" class="node">
+<title>RialWallets</title>
+<polygon fill="blue" stroke="none" points="1178,-2572 1178,-2632 1699,-2632 1699,-2572 1178,-2572" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #0000cc; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1178,-2572 1178,-2632 1699,-2632 1699,-2572 1178,-2572" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1353.14" y="-2593.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="32.00" fill="#ffffff" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #e8e6e3;">RialWallets</text>
+<polygon fill="#e7e2dd" stroke="none" points="1178,-2512 1178,-2572 1699,-2572 1699,-2512 1178,-2512" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1178,-2512 1178,-2572 1699,-2572 1699,-2512 1178,-2512" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1189" y="-2532.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">walletAddress &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="1414.88,-2522.6 1414.88,-2561 1688.72,-2561 1688.72,-2522.6 1414.88,-2522.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="1414.88" y="-2533.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">VARCHAR(50) &#160;&#160;pk</text>
+<polygon fill="#ffffff" stroke="none" points="1178,-2452 1178,-2512 1699,-2512 1699,-2452 1178,-2452" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1178,-2452 1178,-2512 1699,-2512 1699,-2452 1178,-2452" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1189" y="-2472.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">userID &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="1459.85,-2462.6 1459.85,-2501 1688,-2501 1688,-2462.6 1459.85,-2462.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="1609.78" y="-2473.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">INT &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="1178,-2392 1178,-2452 1699,-2452 1699,-2392 1178,-2392" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1178,-2392 1178,-2452 1699,-2452 1699,-2392 1178,-2392" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1189" y="-2412.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">RialBalance &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="1410.96,-2402.6 1410.96,-2441 1688,-2441 1688,-2402.6 1410.96,-2402.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="1435.48" y="-2413.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">DECIMAL(20,8) &#160;&#160;</text>
+<polygon fill="none" stroke="#29235c" stroke-width="2" points="1177,-2391 1177,-2633 1700,-2633 1700,-2391 1177,-2391" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+</g>
+<!-- RialWallets&#45;&gt;Users -->
+<!-- RialWallets&#45;&gt;Users -->
+<g id="edge4" class="edge">
+<title>RialWallets:e-&gt;Users:w</title>
+<path fill="none" stroke="#94a3b8" d="M1700.5,-2482C1750.69,-2482 1733.69,-2428.11 1751,-2381 1774.97,-2315.76 1723.3,-2230.33 1779.22,-2220.86" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #b0a99f;"></path>
+<polygon fill="#94a3b8" stroke="#94a3b8" points="1779.29,-2224.37 1788.99,-2220.12 1778.75,-2217.39 1779.29,-2224.37" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #b0a99f; --darkreader-inline-stroke: #b0a99f;"></polygon>
+</g>
+<!-- EWallets -->
+<g id="node4" class="node">
+<title>EWallets</title>
+<polygon fill="blue" stroke="none" points="1178,-1688 1178,-1748 1699,-1748 1699,-1688 1178,-1688" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #0000cc; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1178,-1688 1178,-1748 1699,-1748 1699,-1688 1178,-1688" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1371.81" y="-1709.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="32.00" fill="#ffffff" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #e8e6e3;">EWallets</text>
+<polygon fill="#e7e2dd" stroke="none" points="1178,-1628 1178,-1688 1699,-1688 1699,-1628 1178,-1628" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1178,-1628 1178,-1688 1699,-1688 1699,-1628 1178,-1628" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1189" y="-1648.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">walletAddress &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="1414.88,-1638.6 1414.88,-1677 1688.72,-1677 1688.72,-1638.6 1414.88,-1638.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="1414.88" y="-1649.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">VARCHAR(50) &#160;&#160;pk</text>
+<polygon fill="#ffffff" stroke="none" points="1178,-1568 1178,-1628 1699,-1628 1699,-1568 1178,-1568" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1178,-1568 1178,-1628 1699,-1628 1699,-1568 1178,-1568" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1189" y="-1588.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">userID &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="1459.85,-1578.6 1459.85,-1617 1688,-1617 1688,-1578.6 1459.85,-1578.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="1609.78" y="-1589.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">INT &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="1178,-1508 1178,-1568 1699,-1568 1699,-1508 1178,-1508" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1178,-1508 1178,-1568 1699,-1568 1699,-1508 1178,-1508" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1189" y="-1528.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">lockedBalance &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="1429.65,-1518.6 1429.65,-1557 1688,-1557 1688,-1518.6 1429.65,-1518.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="1435.48" y="-1529.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">DECIMAL(20,8) &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="1178,-1448 1178,-1508 1699,-1508 1699,-1448 1178,-1448" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1178,-1448 1178,-1508 1699,-1508 1699,-1448 1178,-1448" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1189" y="-1468.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">freeBalance &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="1410.97,-1458.6 1410.97,-1497 1688,-1497 1688,-1458.6 1410.97,-1458.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="1435.48" y="-1469.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">DECIMAL(20,8) &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="1178,-1388 1178,-1448 1699,-1448 1699,-1388 1178,-1388" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1178,-1388 1178,-1448 1699,-1448 1699,-1388 1178,-1388" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1189" y="-1408.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">totalBalance &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="1413.64,-1398.6 1413.64,-1437 1688,-1437 1688,-1398.6 1413.64,-1398.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="1435.48" y="-1409.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">DECIMAL(20,8) &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="1178,-1328 1178,-1388 1699,-1388 1699,-1328 1178,-1328" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1178,-1328 1178,-1388 1699,-1388 1699,-1328 1178,-1328" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1189" y="-1348.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">cryptoID &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="1472.3,-1338.6 1472.3,-1377 1688,-1377 1688,-1338.6 1472.3,-1338.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="1609.78" y="-1349.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">INT &#160;&#160;</text>
+<polygon fill="none" stroke="#29235c" stroke-width="2" points="1177,-1327 1177,-1749 1700,-1749 1700,-1327 1177,-1327" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+</g>
+<!-- EWallets&#45;&gt;Users -->
+<!-- EWallets&#45;&gt;Users -->
+<g id="edge6" class="edge">
+<title>EWallets:e-&gt;Users:w</title>
+<path fill="none" stroke="#94a3b8" d="M1700.5,-1598C1791.75,-1598 1735.49,-1707.08 1751,-1797 1758.43,-1840.07 1745.5,-2165.93 1780.99,-2214.07" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #b0a99f;"></path>
+<polygon fill="#94a3b8" stroke="#94a3b8" points="1778.88,-2216.87 1789.22,-2219.2 1782.59,-2210.93 1778.88,-2216.87" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #b0a99f; --darkreader-inline-stroke: #b0a99f;"></polygon>
+</g>
+<!-- CryptoCurrencies -->
+<g id="node5" class="node">
+<title>CryptoCurrencies</title>
+<polygon fill="blue" stroke="none" points="1792,-1688 1792,-1748 2297,-1748 2297,-1688 1792,-1688" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #0000cc; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1792,-1688 1792,-1748 2297,-1748 2297,-1688 1792,-1688" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1909.35" y="-1709.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="32.00" fill="#ffffff" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #e8e6e3;">CryptoCurrencies</text>
+<polygon fill="#e7e2dd" stroke="none" points="1792,-1628 1792,-1688 2297,-1688 2297,-1628 1792,-1628" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1792,-1628 1792,-1688 2297,-1688 2297,-1628 1792,-1628" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1803" y="-1648.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">currencyID &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="2048.04,-1638.6 2048.04,-1677 2286,-1677 2286,-1638.6 2048.04,-1638.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="2111.7" y="-1649.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">SERIAL &#160;&#160;pk</text>
+<polygon fill="#ffffff" stroke="none" points="1792,-1568 1792,-1628 2297,-1628 2297,-1568 1792,-1568" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1792,-1568 1792,-1628 2297,-1628 2297,-1568 1792,-1568" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1803" y="-1588.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">currenyname &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="2016.42,-1578.6 2016.42,-1617 2286.72,-1617 2286.72,-1578.6 2016.42,-1578.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="2016.42" y="-1589.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">VARCHAR(100) * &#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="1792,-1508 1792,-1568 2297,-1568 2297,-1508 1792,-1508" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1792,-1508 1792,-1568 2297,-1568 2297,-1508 1792,-1508" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1803" y="-1528.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">symbol &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="1982.27,-1518.6 1982.27,-1557 2286,-1557 2286,-1518.6 1982.27,-1518.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="2033.5" y="-1529.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">VARCHAR(10) * &#160;</text>
+<polygon fill="#ffffff" stroke="none" points="1792,-1448 1792,-1508 2297,-1508 2297,-1448 1792,-1448" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1792,-1448 1792,-1508 2297,-1508 2297,-1448 1792,-1448" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1803" y="-1468.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">description &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="2080.98,-1458.6 2080.98,-1497 2286,-1497 2286,-1458.6 2080.98,-1458.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="2177.55" y="-1469.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">TEXT &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="1792,-1388 1792,-1448 2297,-1448 2297,-1388 1792,-1388" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1792,-1388 1792,-1448 2297,-1448 2297,-1388 1792,-1388" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1803" y="-1408.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">launchDate &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="2082.77,-1398.6 2082.77,-1437 2286,-1437 2286,-1398.6 2082.77,-1398.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="2173.98" y="-1409.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">DATE &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="1792,-1328 1792,-1388 2297,-1388 2297,-1328 1792,-1328" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1792,-1328 1792,-1388 2297,-1388 2297,-1328 1792,-1328" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1803" y="-1348.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">marketCap &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="2009.83,-1338.6 2009.83,-1377 2286,-1377 2286,-1338.6 2009.83,-1338.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="2033.48" y="-1349.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">DECIMAL(20,2) &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="1792,-1268 1792,-1328 2297,-1328 2297,-1268 1792,-1268" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1792,-1268 1792,-1328 2297,-1328 2297,-1268 1792,-1268" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1803" y="-1288.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">website &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="1983.16,-1278.6 1983.16,-1317 2286,-1317 2286,-1278.6 1983.16,-1278.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="2028.16" y="-1289.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">VARCHAR(100) &#160;&#160;</text>
+<polygon fill="none" stroke="#29235c" stroke-width="2" points="1791,-1267 1791,-1749 2298,-1749 2298,-1267 1791,-1267" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+</g>
+<!-- EWallets&#45;&gt;CryptoCurrencies -->
+<!-- EWallets&#45;&gt;CryptoCurrencies -->
+<g id="edge8" class="edge">
+<title>EWallets:e-&gt;CryptoCurrencies:w</title>
+<path fill="none" stroke="#94a3b8" d="M1700.5,-1358C1835.63,-1358 1662.05,-1640.68 1779.09,-1657.24" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #b0a99f;"></path>
+<polygon fill="#94a3b8" stroke="#94a3b8" points="1778.78,-1660.73 1788.99,-1657.9 1779.24,-1653.74 1778.78,-1660.73" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #b0a99f; --darkreader-inline-stroke: #b0a99f;"></polygon>
+</g>
+<!-- FiatCurrencies -->
+<g id="node6" class="node">
+<title>FiatCurrencies</title>
+<polygon fill="blue" stroke="none" points="1184,-2108 1184,-2168 1693,-2168 1693,-2108 1184,-2108" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #0000cc; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1184,-2108 1184,-2168 1693,-2168 1693,-2108 1184,-2108" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1326.46" y="-2129.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="32.00" fill="#ffffff" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #e8e6e3;">FiatCurrencies</text>
+<polygon fill="#e7e2dd" stroke="none" points="1184,-2048 1184,-2108 1693,-2108 1693,-2048 1184,-2048" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1184,-2048 1184,-2108 1693,-2108 1693,-2048 1184,-2048" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1195" y="-2068.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">currencyID &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="1442.04,-2058.6 1442.04,-2097 1682,-2097 1682,-2058.6 1442.04,-2058.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="1507.7" y="-2069.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">SERIAL &#160;&#160;pk</text>
+<polygon fill="#ffffff" stroke="none" points="1184,-1988 1184,-2048 1693,-2048 1693,-1988 1184,-1988" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1184,-1988 1184,-2048 1693,-2048 1693,-1988 1184,-1988" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1195" y="-2008.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">currencyCode &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="1434.09,-1998.6 1434.09,-2037 1682,-2037 1682,-1998.6 1434.09,-1998.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="1447.3" y="-2009.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">VARCHAR(3) * &#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="1184,-1928 1184,-1988 1693,-1988 1693,-1928 1184,-1928" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1184,-1928 1184,-1988 1693,-1988 1693,-1928 1184,-1928" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1195" y="-1948.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">currencyName &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="1429.73,-1938.6 1429.73,-1977 1682.23,-1977 1682.23,-1938.6 1429.73,-1938.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="1429.73" y="-1949.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">VARCHAR(50) * &#160;</text>
+<polygon fill="#ffffff" stroke="none" points="1184,-1868 1184,-1928 1693,-1928 1693,-1868 1184,-1868" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1184,-1868 1184,-1928 1693,-1928 1693,-1868 1184,-1868" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1195" y="-1888.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">symbol &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="1382.49,-1878.6 1382.49,-1917 1682,-1917 1682,-1878.6 1382.49,-1878.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="1441.95" y="-1889.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">VARCHAR(10) &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="1184,-1808 1184,-1868 1693,-1868 1693,-1808 1184,-1808" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1184,-1808 1184,-1868 1693,-1868 1693,-1808 1184,-1808" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1195" y="-1828.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">country &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="1384.28,-1818.6 1384.28,-1857 1682,-1857 1682,-1818.6 1384.28,-1818.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="1441.95" y="-1829.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">VARCHAR(50) &#160;&#160;</text>
+<polygon fill="none" stroke="#29235c" stroke-width="2" points="1183,-1807 1183,-2169 1694,-2169 1694,-1807 1183,-1807" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+</g>
+<!-- Transactions -->
+<g id="node7" class="node">
+<title>Transactions</title>
+<polygon fill="blue" stroke="none" points="524,-1688 524,-1748 1088,-1748 1088,-1688 524,-1688" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #0000cc; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="524,-1688 524,-1748 1088,-1748 1088,-1688 524,-1688" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="706.41" y="-1709.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="32.00" fill="#ffffff" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #e8e6e3;">Transactions</text>
+<polygon fill="#e7e2dd" stroke="none" points="524,-1628 524,-1688 1088,-1688 1088,-1628 524,-1628" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="524,-1628 524,-1688 1088,-1688 1088,-1628 524,-1628" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="535" y="-1648.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">transactionID &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="826.45,-1638.6 826.45,-1677 1077,-1677 1077,-1638.6 826.45,-1638.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="902.7" y="-1649.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">SERIAL &#160;&#160;pk</text>
+<polygon fill="#ffffff" stroke="none" points="524,-1568 524,-1628 1088,-1628 1088,-1568 524,-1568" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="524,-1568 524,-1628 1088,-1628 1088,-1568 524,-1568" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="535" y="-1588.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">sourceWalletID &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="807.79,-1578.6 807.79,-1617 1077,-1617 1077,-1578.6 807.79,-1578.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="836.95" y="-1589.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">VARCHAR(50) &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="524,-1508 524,-1568 1088,-1568 1088,-1508 524,-1508" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="524,-1508 524,-1568 1088,-1568 1088,-1508 524,-1508" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="535" y="-1528.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">destinationWalletID &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="837.36,-1518.6 837.36,-1557 1077.41,-1557 1077.41,-1518.6 837.36,-1518.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="837.36" y="-1529.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">VARCHAR(50) &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="524,-1448 524,-1508 1088,-1508 1088,-1448 524,-1448" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="524,-1448 524,-1508 1088,-1508 1088,-1448 524,-1448" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="535" y="-1468.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">cryptoID &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="839.8,-1458.6 839.8,-1497 1077,-1497 1077,-1458.6 839.8,-1458.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="998.78" y="-1469.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">INT &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="524,-1388 524,-1448 1088,-1448 1088,-1388 524,-1388" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="524,-1388 524,-1448 1088,-1448 1088,-1388 524,-1388" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="535" y="-1408.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">volume &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="738.43,-1398.6 738.43,-1437 1077,-1437 1077,-1398.6 738.43,-1398.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="812.03" y="-1409.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">DECIMAL(20,8) * &#160;</text>
+<polygon fill="#ffffff" stroke="none" points="524,-1328 524,-1388 1088,-1388 1088,-1328 524,-1328" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="524,-1328 524,-1388 1088,-1388 1088,-1328 524,-1328" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="535" y="-1348.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">timestamp &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="780.23,-1338.6 780.23,-1377 1077,-1377 1077,-1338.6 780.23,-1338.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="851.2" y="-1349.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">TIMESTAMP * &#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="524,-1268 524,-1328 1088,-1328 1088,-1268 524,-1268" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="524,-1268 524,-1328 1088,-1328 1088,-1268 524,-1268" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="535" y="-1288.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">fee &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="724.22,-1278.6 724.22,-1317 1077,-1317 1077,-1278.6 724.22,-1278.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="842.28" y="-1289.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">DECIMAL(5,2) &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="524,-1208 524,-1268 1088,-1268 1088,-1208 524,-1208" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="524,-1208 524,-1268 1088,-1268 1088,-1208 524,-1208" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="535" y="-1228.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">blockchainNetworkID &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="930.51,-1218.6 930.51,-1257 1077,-1257 1077,-1218.6 930.51,-1218.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="998.78" y="-1229.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">INT &#160;&#160;</text>
+<polygon fill="none" stroke="#29235c" stroke-width="2" points="523,-1207 523,-1749 1089,-1749 1089,-1207 523,-1207" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+</g>
+<!-- Transactions&#45;&gt;EWallets -->
+<!-- Transactions&#45;&gt;EWallets -->
+<g id="edge10" class="edge">
+<title>Transactions:e-&gt;EWallets:w</title>
+<path fill="none" stroke="#94a3b8" d="M1089,-1598C1132.1,-1598 1130.12,-1648.13 1165.47,-1656.75" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #b0a99f;"></path>
+<polygon fill="#94a3b8" stroke="#94a3b8" points="1164.66,-1660.18 1175,-1657.83 1165.46,-1653.22 1164.66,-1660.18" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #b0a99f; --darkreader-inline-stroke: #b0a99f;"></polygon>
+</g>
+<!-- Transactions&#45;&gt;EWallets -->
+<!-- Transactions&#45;&gt;EWallets -->
+<g id="edge12" class="edge">
+<title>Transactions:e-&gt;EWallets:w</title>
+<path fill="none" stroke="#94a3b8" d="M1089,-1538C1150.88,-1538 1115.63,-1643.47 1165.37,-1656.65" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #b0a99f;"></path>
+<polygon fill="#94a3b8" stroke="#94a3b8" points="1164.65,-1660.09 1175,-1657.82 1165.49,-1653.14 1164.65,-1660.09" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #b0a99f; --darkreader-inline-stroke: #b0a99f;"></polygon>
+</g>
+<!-- Transactions&#45;&gt;CryptoCurrencies -->
+<!-- Transactions&#45;&gt;CryptoCurrencies -->
+<g id="edge14" class="edge">
+<title>Transactions:e-&gt;CryptoCurrencies:w</title>
+<path fill="none" stroke="#94a3b8" d="M1089,-1478C1183.36,-1478 1056.43,-1118.75 1126,-1055 1177.2,-1008.08 1700.32,-1007.53 1751,-1055 1797.23,-1098.3 1731.64,-1596.53 1780.43,-1652.83" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #b0a99f;"></path>
+<polygon fill="#94a3b8" stroke="#94a3b8" points="1778.66,-1655.86 1789.15,-1657.31 1781.85,-1649.63 1778.66,-1655.86" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #b0a99f; --darkreader-inline-stroke: #b0a99f;"></polygon>
+</g>
+<!-- BlockchainNetwork -->
+<g id="node9" class="node">
+<title>BlockchainNetwork</title>
+<polygon fill="blue" stroke="none" points="1177,-1246 1177,-1306 1700,-1306 1700,-1246 1177,-1246" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #0000cc; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1177,-1246 1177,-1306 1700,-1306 1700,-1246 1177,-1246" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1290.02" y="-1267.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="32.00" fill="#ffffff" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #e8e6e3;">BlockchainNetwork</text>
+<polygon fill="#e7e2dd" stroke="none" points="1177,-1186 1177,-1246 1700,-1246 1700,-1186 1177,-1186" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1177,-1186 1177,-1246 1700,-1246 1700,-1186 1177,-1186" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1188" y="-1206.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">blockchainNetworkID &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="1515.23,-1196.6 1515.23,-1235 1689.53,-1235 1689.53,-1196.6 1515.23,-1196.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="1515.23" y="-1207.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">SERIAL &#160;&#160;pk</text>
+<polygon fill="#ffffff" stroke="none" points="1177,-1126 1177,-1186 1700,-1186 1700,-1126 1177,-1126" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1177,-1126 1177,-1186 1700,-1186 1700,-1126 1177,-1126" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1188" y="-1146.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">name &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="1356.71,-1136.6 1356.71,-1175 1689,-1175 1689,-1136.6 1356.71,-1136.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="1418.7" y="-1147.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">VARCHAR(100) * &#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="1177,-1066 1177,-1126 1700,-1126 1700,-1066 1177,-1066" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1177,-1066 1177,-1126 1700,-1126 1700,-1066 1177,-1066" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1188" y="-1086.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">protocol &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="1382.51,-1076.6 1382.51,-1115 1689,-1115 1689,-1076.6 1382.51,-1076.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="1436.5" y="-1087.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">VARCHAR(50) * &#160;</text>
+<polygon fill="none" stroke="#29235c" stroke-width="2" points="1176,-1065 1176,-1307 1701,-1307 1701,-1065 1176,-1065" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+</g>
+<!-- Transactions&#45;&gt;BlockchainNetwork -->
+<!-- Transactions&#45;&gt;BlockchainNetwork -->
+<g id="edge16" class="edge">
+<title>Transactions:e-&gt;BlockchainNetwork:w</title>
+<path fill="none" stroke="#94a3b8" d="M1089,-1238C1124.64,-1238 1134.04,-1220.24 1164.35,-1216.63" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #b0a99f;"></path>
+<polygon fill="#94a3b8" stroke="#94a3b8" points="1164.2,-1220.15 1173.99,-1216.09 1163.81,-1213.16 1164.2,-1220.15" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #b0a99f; --darkreader-inline-stroke: #b0a99f;"></polygon>
+</g>
+<!-- BankTransactions -->
+<g id="node8" class="node">
+<title>BankTransactions</title>
+<polygon fill="blue" stroke="none" points="548,-2310 548,-2370 1064,-2370 1064,-2310 548,-2310" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #0000cc; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="548,-2310 548,-2370 1064,-2370 1064,-2310 548,-2310" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="667.29" y="-2331.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="32.00" fill="#ffffff" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #e8e6e3;">BankTransactions</text>
+<polygon fill="#e7e2dd" stroke="none" points="548,-2250 548,-2310 1064,-2310 1064,-2250 548,-2250" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="548,-2250 548,-2310 1064,-2310 1064,-2250 548,-2250" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="559" y="-2270.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">bankTransactionID &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="866.48,-2260.6 866.48,-2299 1053,-2299 1053,-2260.6 866.48,-2260.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="878.7" y="-2271.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">SERIAL &#160;&#160;pk</text>
+<polygon fill="#ffffff" stroke="none" points="548,-2190 548,-2250 1064,-2250 1064,-2190 548,-2190" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="548,-2190 548,-2250 1064,-2250 1064,-2190 548,-2190" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="559" y="-2210.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">bankAccountID &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="888.73,-2200.6 888.73,-2239 1053,-2239 1053,-2200.6 888.73,-2200.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="974.78" y="-2211.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">INT &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="548,-2130 548,-2190 1064,-2190 1064,-2130 548,-2130" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="548,-2130 548,-2190 1064,-2190 1064,-2130 548,-2130" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="559" y="-2150.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">transactionType &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="813.34,-2140.6 813.34,-2179 1053.39,-2179 1053.39,-2140.6 813.34,-2140.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="813.34" y="-2151.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">VARCHAR(10) &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="548,-2070 548,-2130 1064,-2130 1064,-2070 548,-2070" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="548,-2070 548,-2130 1064,-2130 1064,-2070 548,-2070" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="559" y="-2090.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">amount &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="740.22,-2080.6 740.22,-2119 1053,-2119 1053,-2080.6 740.22,-2080.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="788.03" y="-2091.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">DECIMAL(20,2) * &#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="548,-2010 548,-2070 1064,-2070 1064,-2010 548,-2010" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="548,-2010 548,-2070 1064,-2070 1064,-2010 548,-2010" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="559" y="-2030.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">currencyID &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="857.58,-2020.6 857.58,-2059 1053,-2059 1053,-2020.6 857.58,-2020.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="974.78" y="-2031.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">INT &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="548,-1950 548,-2010 1064,-2010 1064,-1950 548,-1950" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="548,-1950 548,-2010 1064,-2010 1064,-1950 548,-1950" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="559" y="-1970.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">transactionDate &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="818.5,-1960.6 818.5,-1999 1053,-1999 1053,-1960.6 818.5,-1960.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="827.2" y="-1971.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">TIMESTAMP * &#160;</text>
+<polygon fill="none" stroke="#29235c" stroke-width="2" points="547,-1949 547,-2371 1065,-2371 1065,-1949 547,-1949" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+</g>
+<!-- BankTransactions&#45;&gt;BankAccounts -->
+<!-- BankTransactions&#45;&gt;BankAccounts -->
+<g id="edge18" class="edge">
+<title>BankTransactions:e-&gt;BankAccounts:w</title>
+<path fill="none" stroke="#94a3b8" d="M1065,-2220C1088.06,-2220 1096.53,-2220 1115.03,-2220" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #b0a99f;"></path>
+<polygon fill="#94a3b8" stroke="#94a3b8" points="1114.99,-2223.5 1124.99,-2220 1114.99,-2216.5 1114.99,-2223.5" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #b0a99f; --darkreader-inline-stroke: #b0a99f;"></polygon>
+</g>
+<!-- BankTransactions&#45;&gt;FiatCurrencies -->
+<!-- BankTransactions&#45;&gt;FiatCurrencies -->
+<g id="edge20" class="edge">
+<title>BankTransactions:e-&gt;FiatCurrencies:w</title>
+<path fill="none" stroke="#94a3b8" d="M1065,-2040C1115.81,-2040 1126.21,-2072.57 1171.02,-2077.4" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #b0a99f;"></path>
+<polygon fill="#94a3b8" stroke="#94a3b8" points="1170.82,-2080.9 1180.99,-2077.92 1171.18,-2073.91 1170.82,-2080.9" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #b0a99f; --darkreader-inline-stroke: #b0a99f;"></polygon>
+</g>
+<!-- Markets -->
+<g id="node10" class="node">
+<title>Markets</title>
+<polygon fill="blue" stroke="none" points="1789,-616 1789,-676 2300,-676 2300,-616 1789,-616" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #0000cc; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1789,-616 1789,-676 2300,-676 2300,-616 1789,-616" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1984.02" y="-637.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="32.00" fill="#ffffff" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #e8e6e3;">Markets</text>
+<polygon fill="#e7e2dd" stroke="none" points="1789,-556 1789,-616 2300,-616 2300,-556 1789,-556" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1789,-556 1789,-616 2300,-616 2300,-556 1789,-556" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1800" y="-576.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">marketID &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="2035.59,-566.6 2035.59,-605 2289,-605 2289,-566.6 2035.59,-566.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="2114.7" y="-577.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">SERIAL &#160;&#160;pk</text>
+<polygon fill="#ffffff" stroke="none" points="1789,-496 1789,-556 2300,-556 2300,-496 1789,-496" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1789,-496 1789,-556 2300,-556 2300,-496 1789,-496" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1800" y="-516.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">baseCurrency &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="2031.19,-506.6 2031.19,-545 2289,-545 2289,-506.6 2031.19,-506.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="2036.5" y="-517.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">VARCHAR(10) * &#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="1789,-436 1789,-496 2300,-496 2300,-436 1789,-436" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1789,-436 1789,-496 2300,-496 2300,-436 1789,-436" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1800" y="-456.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">quoteCurrency &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="2036.56,-446.6 2036.56,-485 2289.06,-485 2289.06,-446.6 2036.56,-446.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="2036.56" y="-457.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">VARCHAR(10) * &#160;</text>
+<polygon fill="#ffffff" stroke="none" points="1789,-376 1789,-436 2300,-436 2300,-376 1789,-376" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1789,-376 1789,-436 2300,-436 2300,-376 1789,-376" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1800" y="-396.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">marketName &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="2014.27,-386.6 2014.27,-425 2289,-425 2289,-386.6 2014.27,-386.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="2018.7" y="-397.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">VARCHAR(100) * &#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="1789,-316 1789,-376 2300,-376 2300,-316 1789,-316" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1789,-316 1789,-376 2300,-376 2300,-316 1789,-316" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1800" y="-336.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">fee &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="1956.49,-326.6 1956.49,-365 2289,-365 2289,-326.6 1956.49,-326.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="2041.83" y="-337.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">DECIMAL(5,2) * &#160;</text>
+<polygon fill="#ffffff" stroke="none" points="1789,-256 1789,-316 2300,-316 2300,-256 1789,-256" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1789,-256 1789,-316 2300,-316 2300,-256 1789,-256" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1800" y="-276.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">currentPrice &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="2011.6,-266.6 2011.6,-305 2289,-305 2289,-266.6 2011.6,-266.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="2024.03" y="-277.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">DECIMAL(20,8) * &#160;</text>
+<polygon fill="none" stroke="#29235c" stroke-width="2" points="1788,-255 1788,-677 2301,-677 2301,-255 1788,-255" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+</g>
+<!-- Orders -->
+<g id="node11" class="node">
+<title>Orders</title>
+<polygon fill="blue" stroke="none" points="1151,-946 1151,-1006 1726,-1006 1726,-946 1151,-946" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #0000cc; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1151,-946 1151,-1006 1726,-1006 1726,-946 1151,-946" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1386.03" y="-967.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="32.00" fill="#ffffff" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #e8e6e3;">Orders</text>
+<polygon fill="#e7e2dd" stroke="none" points="1151,-886 1151,-946 1726,-946 1726,-886 1151,-886" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1151,-886 1151,-946 1726,-946 1726,-886 1151,-886" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1162" y="-906.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">orderID &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="1418.04,-896.6 1418.04,-935 1715,-935 1715,-896.6 1418.04,-896.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="1540.7" y="-907.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">SERIAL &#160;&#160;pk</text>
+<polygon fill="#ffffff" stroke="none" points="1151,-826 1151,-886 1726,-886 1726,-826 1151,-826" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1151,-826 1151,-886 1726,-886 1726,-826 1151,-826" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1162" y="-846.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">userID &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="1459.85,-836.6 1459.85,-875 1715,-875 1715,-836.6 1459.85,-836.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="1636.78" y="-847.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">INT &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="1151,-766 1151,-826 1726,-826 1726,-766 1151,-766" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1151,-766 1151,-826 1726,-826 1726,-766 1151,-766" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1162" y="-786.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">orderType &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="1404.73,-776.6 1404.73,-815 1715,-815 1715,-776.6 1404.73,-776.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="1474.95" y="-787.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">VARCHAR(10) &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="1151,-706 1151,-766 1726,-766 1726,-706 1151,-706" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1151,-706 1151,-766 1726,-766 1726,-706 1151,-706" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1162" y="-726.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">orderTimestamp &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="1455.41,-716.6 1455.41,-755 1715,-755 1715,-716.6 1455.41,-716.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="1489.2" y="-727.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">TIMESTAMP * &#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="1151,-646 1151,-706 1726,-706 1726,-646 1151,-646" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1151,-646 1151,-706 1726,-706 1726,-646 1151,-646" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1162" y="-666.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">marketID &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="1477.62,-656.6 1477.62,-695 1715,-695 1715,-656.6 1477.62,-656.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="1636.78" y="-667.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">INT &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="1151,-586 1151,-646 1726,-646 1726,-586 1151,-586" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="1151,-586 1151,-646 1726,-646 1726,-586 1151,-586" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="1162" y="-606.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">completionTimestamp &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="1501.67,-596.6 1501.67,-635 1715.02,-635 1715.02,-596.6 1501.67,-596.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="1501.67" y="-607.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">TIMESTAMP &#160;&#160;</text>
+<polygon fill="none" stroke="#29235c" stroke-width="2" points="1150,-585 1150,-1007 1727,-1007 1727,-585 1150,-585" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+</g>
+<!-- Orders&#45;&gt;Users -->
+<!-- Orders&#45;&gt;Users -->
+<g id="edge22" class="edge">
+<title>Orders:e-&gt;Users:w</title>
+<path fill="none" stroke="#94a3b8" d="M1727.5,-856C1800.17,-856 1721.8,-2107.85 1781.79,-2212.99" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #b0a99f;"></path>
+<polygon fill="#94a3b8" stroke="#94a3b8" points="1779.34,-2215.51 1789.32,-2219.05 1783.73,-2210.05 1779.34,-2215.51" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #b0a99f; --darkreader-inline-stroke: #b0a99f;"></polygon>
+</g>
+<!-- Orders&#45;&gt;Markets -->
+<!-- Orders&#45;&gt;Markets -->
+<g id="edge24" class="edge">
+<title>Orders:e-&gt;Markets:w</title>
+<path fill="none" stroke="#94a3b8" d="M1727.5,-676C1771.25,-676 1745.24,-601.45 1776.46,-588.05" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #b0a99f;"></path>
+<polygon fill="#94a3b8" stroke="#94a3b8" points="1776.82,-591.54 1786.01,-586.28 1775.54,-584.66 1776.82,-591.54" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #b0a99f; --darkreader-inline-stroke: #b0a99f;"></polygon>
+</g>
+<!-- OTCOrders -->
+<g id="node12" class="node">
+<title>OTCOrders</title>
+<polygon fill="blue" stroke="none" points="587,-924 587,-984 1025,-984 1025,-924 587,-924" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #0000cc; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="587,-924 587,-984 1025,-984 1025,-924 587,-924" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="719.76" y="-945.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="32.00" fill="#ffffff" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #e8e6e3;">OTCOrders</text>
+<polygon fill="#e7e2dd" stroke="none" points="587,-864 587,-924 1025,-924 1025,-864 587,-864" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="587,-864 587,-924 1025,-924 1025,-864 587,-864" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="598" y="-884.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">orderID &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="816.68,-874.6 816.68,-913 1014,-913 1014,-874.6 816.68,-874.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="901.98" y="-885.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">INT &#160;&#160;pk</text>
+<polygon fill="#ffffff" stroke="none" points="587,-804 587,-864 1025,-864 1025,-804 587,-804" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="587,-804 587,-864 1025,-864 1025,-804 587,-804" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="598" y="-824.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">adminID &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="839.8,-814.6 839.8,-853 1014,-853 1014,-814.6 839.8,-814.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="935.78" y="-825.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">INT &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="587,-744 587,-804 1025,-804 1025,-744 587,-744" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="587,-744 587,-804 1025,-804 1025,-744 587,-744" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="598" y="-764.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">volume &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="738.43,-754.6 738.43,-793 1014,-793 1014,-754.6 738.43,-754.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="749.03" y="-765.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">DECIMAL(20,8) * &#160;</text>
+<polygon fill="#ffffff" stroke="none" points="587,-684 587,-744 1025,-744 1025,-684 587,-684" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="587,-684 587,-744 1025,-744 1025,-684 587,-684" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="598" y="-704.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">unitPrice &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="749.17,-694.6 749.17,-733 1014.14,-733 1014.14,-694.6 749.17,-694.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="749.17" y="-705.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">DECIMAL(20,8) * &#160;</text>
+<polygon fill="none" stroke="#29235c" stroke-width="2" points="586,-683 586,-985 1026,-985 1026,-683 586,-683" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+</g>
+<!-- OTCOrders&#45;&gt;Orders -->
+<!-- OTCOrders&#45;&gt;Orders -->
+<g id="edge26" class="edge">
+<title>OTCOrders:e-&gt;Orders:w</title>
+<path fill="none" stroke="#94a3b8" d="M1026,-894C1077.72,-894 1091.78,-912.94 1138.07,-915.67" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #b0a99f;"></path>
+<polygon fill="#94a3b8" stroke="#94a3b8" points="1137.89,-919.17 1147.99,-915.96 1138.09,-912.17 1137.89,-919.17" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #b0a99f; --darkreader-inline-stroke: #b0a99f;"></polygon>
+</g>
+<!-- P2POrders -->
+<g id="node13" class="node">
+<title>P2POrders</title>
+<polygon fill="blue" stroke="none" points="598,-1126 598,-1186 1014,-1186 1014,-1126 598,-1126" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #0000cc; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="598,-1126 598,-1186 1014,-1186 1014,-1126 598,-1126" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="723.29" y="-1147.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="32.00" fill="#ffffff" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #e8e6e3;">P2POrders</text>
+<polygon fill="#e7e2dd" stroke="none" points="598,-1066 598,-1126 1014,-1126 1014,-1066 598,-1066" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="598,-1066 598,-1126 1014,-1126 1014,-1066 598,-1066" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="609" y="-1086.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">orderID &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="816.68,-1076.6 816.68,-1115 1003,-1115 1003,-1076.6 816.68,-1076.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="890.98" y="-1087.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">INT &#160;&#160;pk</text>
+<polygon fill="#ffffff" stroke="none" points="598,-1006 598,-1066 1014,-1066 1014,-1006 598,-1006" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="598,-1006 598,-1066 1014,-1066 1014,-1006 598,-1006" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="609" y="-1026.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">userRole &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="763.73,-1016.6 763.73,-1055 1003.78,-1055 1003.78,-1016.6 763.73,-1016.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="763.73" y="-1027.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">VARCHAR(10) &#160;&#160;</text>
+<polygon fill="none" stroke="#29235c" stroke-width="2" points="597,-1005 597,-1187 1015,-1187 1015,-1005 597,-1005" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+</g>
+<!-- P2POrders&#45;&gt;Orders -->
+<!-- P2POrders&#45;&gt;Orders -->
+<g id="edge28" class="edge">
+<title>P2POrders:e-&gt;Orders:w</title>
+<path fill="none" stroke="#94a3b8" d="M1015,-1096C1020.44,-1096 1113.72,-959.42 1141.81,-924.2" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #b0a99f;"></path>
+<polygon fill="#94a3b8" stroke="#94a3b8" points="1144.18,-926.79 1148.46,-917.1 1139.07,-922.01 1144.18,-926.79" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #b0a99f; --darkreader-inline-stroke: #b0a99f;"></polygon>
+</g>
+<!-- P2PUnitPriceMethod -->
+<g id="node14" class="node">
+<title>P2PUnitPriceMethod</title>
+<polygon fill="blue" stroke="none" points="5.5,-1508 5.5,-1568 480.5,-1568 480.5,-1508 5.5,-1508" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #0000cc; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="5.5,-1508 5.5,-1568 480.5,-1568 480.5,-1508 5.5,-1508" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="85.64" y="-1529.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="32.00" fill="#ffffff" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #e8e6e3;">P2PUnitPriceMethod</text>
+<polygon fill="#e7e2dd" stroke="none" points="5.5,-1448 5.5,-1508 480.5,-1508 480.5,-1448 5.5,-1448" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="5.5,-1448 5.5,-1508 480.5,-1508 480.5,-1448 5.5,-1448" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="16.5" y="-1468.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">orderID &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="253.68,-1458.6 253.68,-1497 469.5,-1497 469.5,-1458.6 253.68,-1458.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="357.48" y="-1469.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">INT &#160;&#160;pk</text>
+<polygon fill="#ffffff" stroke="none" points="5.5,-1388 5.5,-1448 480.5,-1448 480.5,-1388 5.5,-1388" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="5.5,-1388 5.5,-1448 480.5,-1448 480.5,-1388 5.5,-1388" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="16.5" y="-1408.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">unitPrice &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="186.1,-1398.6 186.1,-1437 469.5,-1437 469.5,-1398.6 186.1,-1398.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="204.53" y="-1409.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">DECIMAL(20,8) * &#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="5.5,-1328 5.5,-1388 480.5,-1388 480.5,-1328 5.5,-1328" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="5.5,-1328 5.5,-1388 480.5,-1388 480.5,-1328 5.5,-1328" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="16.5" y="-1348.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">volume &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="175.43,-1338.6 175.43,-1377 469.5,-1377 469.5,-1338.6 175.43,-1338.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="204.53" y="-1349.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">DECIMAL(20,8) * &#160;</text>
+<polygon fill="#ffffff" stroke="none" points="5.5,-1268 5.5,-1328 480.5,-1328 480.5,-1268 5.5,-1268" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="5.5,-1268 5.5,-1328 480.5,-1328 480.5,-1268 5.5,-1268" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="16.5" y="-1288.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">filledVolume &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="217.48,-1278.6 217.48,-1317 470,-1317 470,-1278.6 217.48,-1278.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="217.48" y="-1289.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">DECIMAL(20,8) &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="5.5,-1208 5.5,-1268 480.5,-1268 480.5,-1208 5.5,-1208" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="5.5,-1208 5.5,-1268 480.5,-1268 480.5,-1208 5.5,-1208" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="16.5" y="-1228.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">orderStatus &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="219.02,-1218.6 219.02,-1257 469.5,-1257 469.5,-1218.6 219.02,-1218.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="229.45" y="-1229.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">VARCHAR(15) &#160;&#160;</text>
+<polygon fill="none" stroke="#29235c" stroke-width="2" points="4.5,-1207 4.5,-1569 481.5,-1569 481.5,-1207 4.5,-1207" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+</g>
+<!-- P2PUnitPriceMethod&#45;&gt;P2POrders -->
+<!-- P2PUnitPriceMethod&#45;&gt;P2POrders -->
+<g id="edge30" class="edge">
+<title>P2PUnitPriceMethod:e-&gt;P2POrders:w</title>
+<path fill="none" stroke="#94a3b8" d="M482,-1478C545.07,-1478 498.02,-1255.34 522,-1197 541.72,-1149.03 541.28,-1103.14 585.76,-1096.75" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #b0a99f;"></path>
+<polygon fill="#94a3b8" stroke="#94a3b8" points="585.75,-1100.26 595.49,-1096.1 585.28,-1093.28 585.75,-1100.26" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #b0a99f; --darkreader-inline-stroke: #b0a99f;"></polygon>
+</g>
+<!-- P2PTotalPriceMethod -->
+<g id="node15" class="node">
+<title>P2PTotalPriceMethod</title>
+<polygon fill="blue" stroke="none" points="19.5,-1126 19.5,-1186 466.5,-1186 466.5,-1126 19.5,-1126" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #0000cc; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="19.5,-1126 19.5,-1186 466.5,-1186 466.5,-1126 19.5,-1126" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="78.52" y="-1147.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="32.00" fill="#ffffff" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #e8e6e3;">P2PTotalPriceMethod</text>
+<polygon fill="#e7e2dd" stroke="none" points="19.5,-1066 19.5,-1126 466.5,-1126 466.5,-1066 19.5,-1066" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="19.5,-1066 19.5,-1126 466.5,-1126 466.5,-1066 19.5,-1066" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="30.5" y="-1086.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">orderID &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="253.68,-1076.6 253.68,-1115 455.5,-1115 455.5,-1076.6 253.68,-1076.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="343.48" y="-1087.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">INT &#160;&#160;pk</text>
+<polygon fill="#ffffff" stroke="none" points="19.5,-1006 19.5,-1066 466.5,-1066 466.5,-1006 19.5,-1006" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="19.5,-1006 19.5,-1066 466.5,-1066 466.5,-1006 19.5,-1006" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="30.5" y="-1026.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">totalPrice &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="190.56,-1016.6 190.56,-1055 455.53,-1055 455.53,-1016.6 190.56,-1016.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="190.56" y="-1027.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">DECIMAL(20,8) * &#160;</text>
+<polygon fill="none" stroke="#29235c" stroke-width="2" points="18.5,-1005 18.5,-1187 467.5,-1187 467.5,-1005 18.5,-1005" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+</g>
+<!-- P2PTotalPriceMethod&#45;&gt;P2POrders -->
+<!-- P2PTotalPriceMethod&#45;&gt;P2POrders -->
+<g id="edge32" class="edge">
+<title>P2PTotalPriceMethod:e-&gt;P2POrders:w</title>
+<path fill="none" stroke="#94a3b8" d="M468,-1096C521.3,-1096 537.44,-1096 585.51,-1096" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #b0a99f;"></path>
+<polygon fill="#94a3b8" stroke="#94a3b8" points="585.49,-1099.5 595.49,-1096 585.49,-1092.5 585.49,-1099.5" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #b0a99f; --darkreader-inline-stroke: #b0a99f;"></polygon>
+</g>
+<!-- P2PTotalVolumeMethod -->
+<g id="node16" class="node">
+<title>P2PTotalVolumeMethod</title>
+<polygon fill="blue" stroke="none" points="2,-924 2,-984 484,-984 484,-924 2,-924" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #0000cc; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="2,-924 2,-984 484,-984 484,-924 2,-924" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="59.88" y="-945.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="32.00" fill="#ffffff" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #e8e6e3;">P2PTotalVolumeMethod</text>
+<polygon fill="#e7e2dd" stroke="none" points="2,-864 2,-924 484,-924 484,-864 2,-864" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="2,-864 2,-924 484,-924 484,-864 2,-864" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="13" y="-884.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">orderID &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="253.68,-874.6 253.68,-913 473,-913 473,-874.6 253.68,-874.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="360.98" y="-885.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">INT &#160;&#160;pk</text>
+<polygon fill="#ffffff" stroke="none" points="2,-804 2,-864 484,-864 484,-804 2,-804" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="2,-804 2,-864 484,-864 484,-804 2,-804" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="13" y="-824.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">totalVolume &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="208.66,-814.6 208.66,-853 473.62,-853 473.62,-814.6 208.66,-814.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="208.66" y="-825.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">DECIMAL(20,8) * &#160;</text>
+<polygon fill="none" stroke="#29235c" stroke-width="2" points="1,-803 1,-985 485,-985 485,-803 1,-803" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+</g>
+<!-- P2PTotalVolumeMethod&#45;&gt;P2POrders -->
+<!-- P2PTotalVolumeMethod&#45;&gt;P2POrders -->
+<g id="edge34" class="edge">
+<title>P2PTotalVolumeMethod:e-&gt;P2POrders:w</title>
+<path fill="none" stroke="#94a3b8" d="M485,-894C532.81,-894 499.29,-952.93 522,-995 546.59,-1040.55 542.01,-1088.33 585.56,-1095.17" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #b0a99f;"></path>
+<polygon fill="#94a3b8" stroke="#94a3b8" points="585.26,-1098.65 595.49,-1095.89 585.77,-1091.67 585.26,-1098.65" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #b0a99f; --darkreader-inline-stroke: #b0a99f;"></polygon>
+</g>
+<!-- Trades -->
+<g id="node17" class="node">
+<title>Trades</title>
+<polygon fill="blue" stroke="none" points="553.5,-602 553.5,-662 1058.5,-662 1058.5,-602 553.5,-602" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #0000cc; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="553.5,-602 553.5,-662 1058.5,-662 1058.5,-602 553.5,-602" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="753.53" y="-623.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="32.00" fill="#ffffff" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #e8e6e3;">Trades</text>
+<polygon fill="#e7e2dd" stroke="none" points="553.5,-542 553.5,-602 1058.5,-602 1058.5,-542 553.5,-542" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="553.5,-542 553.5,-602 1058.5,-602 1058.5,-542 553.5,-542" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="564.5" y="-562.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">tradeID &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="784.66,-552.6 784.66,-591 1047.5,-591 1047.5,-552.6 784.66,-552.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="873.2" y="-563.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">SERIAL &#160;&#160;pk</text>
+<polygon fill="#ffffff" stroke="none" points="553.5,-482 553.5,-542 1058.5,-542 1058.5,-482 553.5,-482" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="553.5,-482 553.5,-542 1058.5,-542 1058.5,-482 553.5,-482" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="564.5" y="-502.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">orderID &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="833.58,-492.6 833.58,-531 1047.5,-531 1047.5,-492.6 833.58,-492.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="969.28" y="-503.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">INT &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="553.5,-422 553.5,-482 1058.5,-482 1058.5,-422 553.5,-422" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="553.5,-422 553.5,-482 1058.5,-482 1058.5,-422 553.5,-422" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="564.5" y="-442.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">tradeType &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="771.35,-432.6 771.35,-471 1047.5,-471 1047.5,-432.6 771.35,-432.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="807.45" y="-443.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">VARCHAR(10) &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="553.5,-362 553.5,-422 1058.5,-422 1058.5,-362 553.5,-362" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="553.5,-362 553.5,-422 1058.5,-422 1058.5,-362 553.5,-362" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="564.5" y="-382.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">amount &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="740.22,-372.6 740.22,-411 1047.5,-411 1047.5,-372.6 740.22,-372.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="782.53" y="-383.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">DECIMAL(20,8) * &#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="553.5,-302 553.5,-362 1058.5,-362 1058.5,-302 553.5,-302" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="553.5,-302 553.5,-362 1058.5,-362 1058.5,-302 553.5,-302" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="564.5" y="-322.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">price &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="721.53,-312.6 721.53,-351 1047.5,-351 1047.5,-312.6 721.53,-312.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="782.53" y="-323.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">DECIMAL(20,8) * &#160;</text>
+<polygon fill="#ffffff" stroke="none" points="553.5,-242 553.5,-302 1058.5,-302 1058.5,-242 553.5,-242" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="553.5,-242 553.5,-302 1058.5,-302 1058.5,-242 553.5,-242" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="564.5" y="-262.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">tradeTimestamp &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="822.36,-252.6 822.36,-291 1048.16,-291 1048.16,-252.6 822.36,-252.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="822.36" y="-263.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">TIMESTAMP * &#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="553.5,-182 553.5,-242 1058.5,-242 1058.5,-182 553.5,-182" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="553.5,-182 553.5,-242 1058.5,-242 1058.5,-182 553.5,-182" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="564.5" y="-202.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">fee &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="724.22,-192.6 724.22,-231 1047.5,-231 1047.5,-192.6 724.22,-192.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="812.78" y="-203.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">DECIMAL(5,2) &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="553.5,-122 553.5,-182 1058.5,-182 1058.5,-122 553.5,-122" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="553.5,-122 553.5,-182 1058.5,-182 1058.5,-122 553.5,-122" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="564.5" y="-142.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">makerUserID &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="874.46,-132.6 874.46,-171 1047.5,-171 1047.5,-132.6 874.46,-132.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="969.28" y="-143.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">INT &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="553.5,-62 553.5,-122 1058.5,-122 1058.5,-62 553.5,-62" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="553.5,-62 553.5,-122 1058.5,-122 1058.5,-62 553.5,-62" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="564.5" y="-82.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">takerUserID &#160;&#160;</text>
+<polygon fill="#e7e2dd" stroke="none" points="865.58,-72.6 865.58,-111 1047.5,-111 1047.5,-72.6 865.58,-72.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #322b24; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="969.28" y="-83.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">INT &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="553.5,-2 553.5,-62 1058.5,-62 1058.5,-2 553.5,-2" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<polygon fill="none" stroke="#29235c" points="553.5,-2 553.5,-62 1058.5,-62 1058.5,-2 553.5,-2" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+<text text-anchor="start" x="564.5" y="-22.2" font-family="Helvetica,sans-Serif" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">marketID &#160;&#160;</text>
+<polygon fill="#ffffff" stroke="none" points="845.12,-12.6 845.12,-51 1047.5,-51 1047.5,-12.6 845.12,-12.6" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #181a1b; --darkreader-inline-stroke: none;"></polygon>
+<text text-anchor="start" x="969.28" y="-23.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="32.00" fill="#29235c" data-darkreader-inline-fill="" style="--darkreader-inline-fill: #a09ad8;">INT &#160;&#160;</text>
+<polygon fill="none" stroke="#29235c" stroke-width="2" points="552.5,-1 552.5,-663 1059.5,-663 1059.5,-1 552.5,-1" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #a09ad8;"></polygon>
+</g>
+<!-- Trades&#45;&gt;Markets -->
+<!-- Trades&#45;&gt;Markets -->
+<g id="edge38" class="edge">
+<title>Trades:e-&gt;Markets:w</title>
+<path fill="none" stroke="#94a3b8" d="M1060,-32C1426.01,-32 1525.55,-191.67 1751,-480 1778.93,-515.73 1744.98,-574.23 1776.22,-584.45" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #b0a99f;"></path>
+<polygon fill="#94a3b8" stroke="#94a3b8" points="1775.62,-587.9 1786,-585.79 1776.57,-580.97 1775.62,-587.9" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #b0a99f; --darkreader-inline-stroke: #b0a99f;"></polygon>
+</g>
+<!-- Trades&#45;&gt;Orders -->
+<!-- Trades&#45;&gt;Orders -->
+<g id="edge36" class="edge">
+<title>Trades:e-&gt;Orders:w</title>
+<path fill="none" stroke="#94a3b8" d="M1060,-512C1148,-512 1065.31,-882.03 1138.65,-913.83" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: #b0a99f;"></path>
+<polygon fill="#94a3b8" stroke="#94a3b8" points="1137.52,-917.17 1148.02,-915.7 1138.9,-910.31 1137.52,-917.17" data-darkreader-inline-fill="" data-darkreader-inline-stroke="" style="--darkreader-inline-fill: #b0a99f; --darkreader-inline-stroke: #b0a99f;"></polygon>
+</g>
+</g>
+</g></svg>

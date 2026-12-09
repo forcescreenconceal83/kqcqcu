@@ -1,0 +1,30 @@
+SELECT
+    o.orderID,
+    o.userID,
+    c.symbol AS currency,
+    CASE
+        WHEN p2pMethod.unitPrice IS NOT NULL THEN p2pMethod.volume - p2pMethod.filledVolume
+        WHEN p2pTotalVolume.totalVolume IS NOT NULL THEN p2pTotalVolume.totalVolume - COALESCE((SELECT SUM(filledVolume) FROM P2PUnitPriceMethod WHERE orderID = p2pTotalVolume.orderID), 0)
+    END AS amount,
+    COALESCE(p2pMethod.unitPrice, p2pTotalPrice.totalPrice) AS price,
+    COALESCE(p2pMethod.orderStatus, 'open') AS status
+FROM
+    Orders o
+JOIN
+    Markets m ON o.marketID = m.marketID
+JOIN
+    CryptoCurrencies c ON m.baseCurrency = c.currencyID
+LEFT JOIN
+    P2POrders po ON o.orderID = po.orderID
+LEFT JOIN
+    P2PUnitPriceMethod p2pMethod ON po.orderID = p2pMethod.orderID
+LEFT JOIN
+    P2PTotalPriceMethod p2pTotalPrice ON po.orderID = p2pTotalPrice.orderID
+LEFT JOIN
+    P2PTotalVolumeMethod p2pTotalVolume ON po.orderID = p2pTotalVolume.orderID
+WHERE
+    o.userID = 1
+    AND (
+        'closed' IS NULL OR
+        p2pMethod.orderStatus = 'closed'
+    );
